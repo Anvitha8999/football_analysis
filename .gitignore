@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large artifacts / generated outputs
+runs/
+output_videos/
+audio_commentaries/
+*.avi
+*.mp4
+*.mov
+
+# Model weights/checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Logs/cache
+*.log
+.cache/

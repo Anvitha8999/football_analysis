@@ -1,0 +1,15 @@
+names:
+- ball
+- goalkeeper
+- player
+- referee
+nc: 4
+roboflow:
+  license: CC BY 4.0
+  project: football-players-detection-3zvbc
+  url: https://universe.roboflow.com/roboflow-jvuqo/football-players-detection-3zvbc/dataset/1
+  version: 1
+  workspace: roboflow-jvuqo
+test: C:\Users\reshmamerinthomas\Desktop\football_analysis\training\football-players-detection-1\football-players-detection-1\test
+train: C:\Users\reshmamerinthomas\Desktop\football_analysis\training\football-players-detection-1\football-players-detection-1\train
+val: C:\Users\reshmamerinthomas\Desktop\football_analysis\training\football-players-detection-1\football-players-detection-1\valid
